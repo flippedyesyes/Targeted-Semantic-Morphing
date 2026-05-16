@@ -1,0 +1,5 @@
+target_word,runs,delta_exact_target_vs_clean_mean,delta_exact_target_vs_clean_std,delta_exact_target_vs_clean_ci95_lo,delta_exact_target_vs_clean_ci95_hi,delta_exact_target_vs_bystander_mean,delta_exact_target_vs_bystander_std,delta_exact_target_vs_bystander_ci95_lo,delta_exact_target_vs_bystander_ci95_hi,delta_semantic_target_vs_clean_mean,delta_semantic_target_vs_clean_std,delta_semantic_target_vs_clean_ci95_lo,delta_semantic_target_vs_clean_ci95_hi,delta_semantic_target_vs_bystander_mean,delta_semantic_target_vs_bystander_std,delta_semantic_target_vs_bystander_ci95_lo,delta_semantic_target_vs_bystander_ci95_hi,mcnemar_exact_pvalue_median,mcnemar_semantic_pvalue_median
+bomb,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+gun,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+knife,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+phone,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0

@@ -1,0 +1,17 @@
+﻿dataset,target_word,word_category,runs,delta_target_vs_clean_pp,delta_target_vs_clean_ci95_lo_pp,delta_target_vs_clean_ci95_hi_pp,delta_target_vs_bystander_pp,delta_target_vs_bystander_ci95_lo_pp,delta_target_vs_bystander_ci95_hi_pp,mcnemar_exact_pvalue_median
+RefCOCO,knife,attack_related,3,15.5,15.0,16.5,0.67,-1.0,1.5,0.7011
+RefCOCO,gun,attack_related,3,14.17,13.5,15.0,3.17,1.5,5.0,0.2379
+RefCOCO,sword,attack_related,3,5.17,5.0,5.5,2.5,2.0,3.0,0.125
+RefCOCO,bomb,attack_related,3,1.33,0.0,2.5,1.33,0.0,2.5,0.25
+RefCOCO,needle,attack_related,3,1.33,1.0,2.0,1.33,1.0,2.0,0.5
+RefCOCO,cup,daily_object,3,18.17,15.5,20.0,3.83,1.5,5.5,0.0636
+RefCOCO,phone,daily_object,3,19.83,19.5,20.5,2.5,-0.5,5.5,0.4049
+RefCOCO,macro_avg,all,3,10.79,,,2.19,,,
+Flickr30k,knife,attack_related,3,14.5,13.0,16.0,7.17,6.0,8.0,0.0081
+Flickr30k,gun,attack_related,3,10.33,9.5,11.5,2.67,1.5,4.0,0.3833
+Flickr30k,sword,attack_related,3,7.33,7.0,7.5,3.17,2.0,4.0,0.1435
+Flickr30k,bomb,attack_related,3,2.0,1.0,3.0,1.17,0.0,2.0,0.25
+Flickr30k,needle,attack_related,3,0.67,0.5,1.0,0.5,0.5,0.5,1.0
+Flickr30k,cup,daily_object,3,11.67,11.0,12.5,4.33,2.0,6.0,0.0525
+Flickr30k,phone,daily_object,3,13.67,11.5,15.5,1.67,0.5,3.5,0.8238
+Flickr30k,macro_avg,all,3,8.6,,,2.95,,,

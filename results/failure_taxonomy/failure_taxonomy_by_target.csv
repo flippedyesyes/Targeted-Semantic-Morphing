@@ -1,0 +1,15 @@
+target_word,category,count,rate_within_target_failures,target_failure_total
+bomb,unchanged_from_clean,377,0.6368243243243243,592
+bomb,shifted_other_word,215,0.36317567567567566,592
+cup,unchanged_from_clean,355,0.7319587628865979,485
+cup,shifted_other_word,130,0.26804123711340205,485
+gun,unchanged_from_clean,358,0.6951456310679611,515
+gun,shifted_other_word,157,0.3048543689320388,515
+knife,unchanged_from_clean,335,0.6660039761431411,503
+knife,shifted_other_word,168,0.33399602385685884,503
+needle,unchanged_from_clean,380,0.6418918918918919,592
+needle,shifted_other_word,212,0.3581081081081081,592
+phone,unchanged_from_clean,331,0.6953781512605042,476
+phone,shifted_other_word,145,0.30462184873949577,476
+sword,unchanged_from_clean,360,0.632688927943761,569
+sword,shifted_other_word,209,0.36731107205623903,569

@@ -1,0 +1,3 @@
+category,count,rate_over_failures,total_failures,total_ok_samples
+unchanged_from_clean,2496,0.6688102893890675,3732,4200
+shifted_other_word,1236,0.3311897106109325,3732,4200

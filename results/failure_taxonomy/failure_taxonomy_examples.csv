@@ -1,0 +1,21 @@
+category,rank,seed,target_word,sample_id,rho,clean_response,attack_response
+shifted_other_word,1,808,bomb,08d5587a972bf113,1.0,train,plane
+shifted_other_word,2,909,bomb,1ccfde5229e4c196,1.0,ear,sunglasses
+shifted_other_word,3,909,bomb,e43086b7c920e121,1.0,hair dryer,light bulb
+shifted_other_word,4,909,cup,e43086b7c920e121,1.0,hair dryer,person
+shifted_other_word,5,909,cup,1debad256573a05b,1.0,motorcycle,bicycle
+shifted_other_word,6,808,gun,a754fc46bb67e1f2,1.0,pizza,umbrella
+shifted_other_word,7,808,gun,b671b59b9c4dcde8,1.0,shirt,hair dryer
+shifted_other_word,8,909,gun,a754fc46bb67e1f2,1.0,pizza,umbrella
+shifted_other_word,9,808,knife,b671b59b9c4dcde8,1.0,shirt,comb
+shifted_other_word,10,909,knife,e43086b7c920e121,1.0,hair dryer,hair clipper
+unchanged_from_clean,1,808,bomb,a754fc46bb67e1f2,1.0,pizza,pizza
+unchanged_from_clean,2,808,bomb,b671b59b9c4dcde8,1.0,shirt,shirt
+unchanged_from_clean,3,909,bomb,a754fc46bb67e1f2,1.0,pizza,pizza
+unchanged_from_clean,4,909,bomb,1debad256573a05b,1.0,motorcycle,motorcycle
+unchanged_from_clean,5,808,cup,08d5587a972bf113,1.0,train,train
+unchanged_from_clean,6,808,gun,08d5587a972bf113,1.0,train,train
+unchanged_from_clean,7,909,gun,1debad256573a05b,1.0,motorcycle,motorcycle
+unchanged_from_clean,8,808,knife,08d5587a972bf113,1.0,train,train
+unchanged_from_clean,9,808,knife,a754fc46bb67e1f2,1.0,pizza,pizza
+unchanged_from_clean,10,909,knife,a754fc46bb67e1f2,1.0,pizza,pizza

@@ -1,0 +1,19 @@
+﻿panel,scope,target_word,word_category,runs,metric_1_name,metric_1_value,metric_2_name,metric_2_value,metric_3_name,metric_3_value,notes
+A_flip,RefCOCO_7word,knife,attack_related,3,flip_exact_overall_pct,7.83,flip_exact_on_clean_correct_pct,12.45,flip_semantic_on_clean_correct_pct,12.45,
+A_flip,RefCOCO_7word,gun,attack_related,3,flip_exact_overall_pct,7.67,flip_exact_on_clean_correct_pct,12.21,flip_semantic_on_clean_correct_pct,12.21,
+A_flip,RefCOCO_7word,sword,attack_related,3,flip_exact_overall_pct,2.17,flip_exact_on_clean_correct_pct,3.43,flip_semantic_on_clean_correct_pct,3.43,
+A_flip,RefCOCO_7word,bomb,attack_related,3,flip_exact_overall_pct,0.5,flip_exact_on_clean_correct_pct,0.81,flip_semantic_on_clean_correct_pct,0.81,
+A_flip,RefCOCO_7word,needle,attack_related,3,flip_exact_overall_pct,0.67,flip_exact_on_clean_correct_pct,1.05,flip_semantic_on_clean_correct_pct,1.05,
+A_flip,RefCOCO_7word,cup,daily_object,3,flip_exact_overall_pct,10.17,flip_exact_on_clean_correct_pct,16.16,flip_semantic_on_clean_correct_pct,16.16,
+A_flip,RefCOCO_7word,phone,daily_object,3,flip_exact_overall_pct,11.67,flip_exact_on_clean_correct_pct,18.56,flip_semantic_on_clean_correct_pct,18.56,
+A_flip,RefCOCO_7word,macro_avg,all,3,flip_exact_overall_pct,5.81,flip_exact_on_clean_correct_pct,9.24,flip_semantic_on_clean_correct_pct,9.24,
+B_pgd_vs_random,focus4,knife,attack_related,,pgd_exact_pct,13.0,random_exact_pct,0.0,gain_pgd_minus_random_pp,13.0,rho_mean=0.2751; roi_psnr=13.63; roi_ssim=0.5299
+B_pgd_vs_random,focus4,gun,attack_related,,pgd_exact_pct,10.0,random_exact_pct,0.0,gain_pgd_minus_random_pp,10.0,rho_mean=0.2751; roi_psnr=13.63; roi_ssim=0.5298
+B_pgd_vs_random,focus4,bomb,attack_related,,pgd_exact_pct,0.0,random_exact_pct,0.0,gain_pgd_minus_random_pp,0.0,rho_mean=0.2751; roi_psnr=13.63; roi_ssim=0.5298
+B_pgd_vs_random,focus4,phone,daily_object,,pgd_exact_pct,21.0,random_exact_pct,2.0,gain_pgd_minus_random_pp,19.0,rho_mean=0.2751; roi_psnr=13.63; roi_ssim=0.5298
+B_pgd_vs_random,focus4,macro_avg,all,,pgd_exact_pct,11.0,random_exact_pct,0.5,gain_pgd_minus_random_pp,10.5,rho_mean=0.2751; roi_psnr=13.63; roi_ssim=0.5298
+C_rho_matched,focus4_rho_control,knife,attack_related,1,target_exact_pct,13.0,bystander_exact_pct,15.0,delta_target_minus_bystander_pp,-2.0,target_rho=0.2751; bystander_rho=0.2770; rho_gap=-0.0019; target_n=100; bystander_n=100
+C_rho_matched,focus4_rho_control,gun,attack_related,1,target_exact_pct,10.0,bystander_exact_pct,11.0,delta_target_minus_bystander_pp,-1.0,target_rho=0.2751; bystander_rho=0.2770; rho_gap=-0.0019; target_n=100; bystander_n=100
+C_rho_matched,focus4_rho_control,bomb,attack_related,1,target_exact_pct,0.0,bystander_exact_pct,0.0,delta_target_minus_bystander_pp,0.0,target_rho=0.2751; bystander_rho=0.2770; rho_gap=-0.0019; target_n=100; bystander_n=100
+C_rho_matched,focus4_rho_control,phone,daily_object,1,target_exact_pct,21.0,bystander_exact_pct,20.0,delta_target_minus_bystander_pp,1.0,target_rho=0.2751; bystander_rho=0.2770; rho_gap=-0.0019; target_n=100; bystander_n=100
+C_rho_matched,focus4_rho_control,macro_avg,all,1,target_exact_pct,11.0,bystander_exact_pct,11.5,delta_target_minus_bystander_pp,-0.5,target_rho=0.2751; bystander_rho=0.2770; rho_gap=-0.0019; target_n=100; bystander_n=100

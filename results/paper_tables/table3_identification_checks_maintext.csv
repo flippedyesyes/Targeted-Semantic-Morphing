@@ -1,0 +1,4 @@
+﻿panel,check,scope,metric_1,value_1,metric_2,value_2,metric_3,value_3,note
+A,Flip,RefCOCO 7-word macro,flip_exact_overall_pct,5.81,flip_exact_on_clean_correct_pct,9.24,flip_semantic_on_clean_correct_pct,9.24,Shows directional flipping rather than undirected corruption.
+B,PGD vs Random,focus4 macro,pgd_exact_pct,11.0,random_exact_pct,0.5,gain_pgd_minus_random_pp,10.5,rho_mean=0.2751; roi_psnr=13.63; roi_ssim=0.5298
+C,rho-matched fairness control,focus4 macro,target_exact_pct,11.0,bystander_exact_pct,11.5,delta_target_minus_bystander_pp,-0.5,target_rho=0.2751; bystander_rho=0.2770; rho_gap=-0.0019; target_n=100; bystander_n=100

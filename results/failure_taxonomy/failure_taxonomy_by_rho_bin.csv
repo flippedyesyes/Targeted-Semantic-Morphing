@@ -1,0 +1,7 @@
+rho_bin,category,count,rate_within_rho_bin,rho_bin_failure_total
+small(<0.15),unchanged_from_clean,776,0.782258064516129,992
+small(<0.15),shifted_other_word,216,0.21774193548387097,992
+medium(0.15-0.30),unchanged_from_clean,1022,0.6728110599078341,1519
+medium(0.15-0.30),shifted_other_word,497,0.3271889400921659,1519
+large(>0.30),unchanged_from_clean,698,0.5716625716625716,1221
+large(>0.30),shifted_other_word,523,0.4283374283374283,1221

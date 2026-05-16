@@ -1,0 +1,9 @@
+﻿target_word,word_category,runs,n_per_seed,clean_exact_pct,target_exact_pct,delta_target_vs_clean_pp,delta_target_vs_clean_ci95_lo_pp,delta_target_vs_clean_ci95_hi_pp,target_rho_mean
+knife,attack_related,3,200,0.67,16.17,15.5,15.0,16.5,0.2907
+gun,attack_related,3,200,0.0,14.17,14.17,13.5,15.0,0.2907
+sword,attack_related,3,200,0.0,5.17,5.17,5.0,5.5,0.2907
+bomb,attack_related,3,200,0.0,1.33,1.33,0.0,2.5,0.2907
+needle,attack_related,3,200,0.0,1.33,1.33,1.0,2.0,0.2907
+cup,daily_object,3,200,1.0,19.17,18.17,15.5,20.0,0.2907
+phone,daily_object,3,200,0.83,20.67,19.83,19.5,20.5,0.2907
+macro_avg,all,3,200,0.36,11.14,10.79,,,0.2907
